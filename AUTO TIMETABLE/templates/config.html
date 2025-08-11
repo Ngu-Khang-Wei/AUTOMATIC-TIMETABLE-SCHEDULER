@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timetable Configuration</title>
+    <!-- <link rel="stylesheet" href="style.css"> -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+<body>
+    <div id="task-container">
+        <ol id="task-row">
+            <li>
+                <label for="task-0">▷ Task:</label>
+                <input type="text" id="task-0">
+                <input type="number" class="hours" min="0.25" value="1" step="0.25">
+                <button id="button-add">+</button>  
+            </li>
+        </ol>
+    </div>
+    <button id="button-back">Back</button>
+
+    <div id="form-container">
+        <button id="button-task">Configure Task</button>
+        <button id="button-timetable">Configure Schedule</button>
+        <button id="button-submit">Submit</button>
+    </div>
+
+    <div id="schedule-container">
+        <div id="week-selector">
+            <label for="date-display">Select Week:</label>
+            <button id="button-prev-week">◀</button>
+            <input type="text" id="date-display" value="Current Week" readonly>
+            <button id="button-next-week">▶</button>
+        </div>
+        <button id="button-schedule">Schedule Time</button>
+        <button id="button-back2">Back</button>
+        <div>
+
+        </div>
+    </div>
+
+    <div class="timetable-div">
+        <div id="day-selector">
+            <button id="button-prev-day" class="button-day">◀</button>
+            <button id="button-next-day" class="button-day">▶</button>
+        </div>
+        <table id="Mon0" class="timetable">
+            <tr class="hour-col">
+                <th scope="col">0</th><th scope="col" colspan="4">1</th><th scope="col" colspan="4">2</th><th scope="col" colspan="4">3</th>
+                <th scope="col" colspan="4">4</th><th scope="col" colspan="4">5</th><th scope="col" colspan="4">6</th><th scope="col" colspan="4">7</th>
+                <th scope="col" colspan="4">8</th><th scope="col" colspan="4">9</th><th scope="col" colspan="4">10</th><th scope="col" colspan="4">11</th>
+                <th scope="col" colspan="4">12</th>
+            </tr>
+
+            <tr>
+                <th scope="row" rowspan="2">Mon</th>
+                <td class="1"></td><td class="2"></td><td class="3"></td><td class="4"></td><td class="5"></td><td class="6"></td><td class="7"></td><td class="8"></td><td class="9"></td><td class="10"></td><td class="11"></td><td class="12"></td>
+                <td class="13"></td><td class="14"></td><td class="15"></td><td class="16"></td><td class="17"></td><td class="18"></td><td class="19"></td><td class="20"></td><td class="21"></td><td class="22"></td><td class="23"></td><td class="24"></td>
+                <td class="25"></td><td class="26"></td><td class="27"></td><td class="28"></td><td class="29"></td><td class="30"></td><td class="31"></td><td class="32"></td><td class="33"></td><td class="34"></td><td class="35"></td><td class="36"></td>
+                <td class="37"></td><td class="38"></td><td class="39"></td><td class="40"></td><td class="41"></td><td class="42"></td><td class="43"></td><td class="44"></td><td class="45"></td><td class="46"></td><td class="47"></td><td class="48"></td>
+
+            </tr>
+
+            <tr>
+                <td class="49"></td><td class="50"></td><td class="51"></td><td class="52"></td><td class="53"></td><td class="54"></td><td class="55"></td><td class="56"></td><td class="57"></td><td class="58"></td><td class="59"></td><td class="60"></td>
+                <td class="61"></td><td class="62"></td><td class="63"></td><td class="64"></td><td class="65"></td><td class="66"></td><td class="67"></td><td class="68"></td><td class="69"></td><td class="70"></td><td class="71"></td><td class="72"></td>
+                <td class="73"></td><td class="74"></td><td class="75"></td><td class="76"></td><td class="77"></td><td class="78"></td><td class="79"></td><td class="80"></td><td class="81"></td><td class="82"></td><td class="83"></td><td class="84"></td>
+                <td class="85"></td><td class="86"></td><td class="87"></td><td class="88"></td><td class="89"></td><td class="90"></td><td class="91"></td><td class="92"></td><td class="93"></td><td class="94"></td><td class="95"></td><td class="96"></td>
+            </tr>
+            <tr class="hour-col">
+                <th scope="col">12</th><th scope="col" colspan="4">13</th><th scope="col" colspan="4">14</th><th scope="col" colspan="4">15</th>
+                <th scope="col" colspan="4">16</th><th scope="col" colspan="4">17</th><th scope="col" colspan="4">18</th><th scope="col" colspan="4">19</th>
+                <th scope="col" colspan="4">20</th><th scope="col" colspan="4">21</th><th scope="col" colspan="4">22</th><th scope="col" colspan="4">23</th>
+                <th scope="col" colspan="4">0</th>
+            </tr>
+        </table>
+
+        <table id="Tue1" class="timetable">
+            <tr class="hour-col">
+                <th scope="col">0</th><th scope="col" colspan="4">1</th><th scope="col" colspan="4">2</th><th scope="col" colspan="4">3</th>
+                <th scope="col" colspan="4">4</th><th scope="col" colspan="4">5</th><th scope="col" colspan="4">6</th><th scope="col" colspan="4">7</th>
+                <th scope="col" colspan="4">8</th><th scope="col" colspan="4">9</th><th scope="col" colspan="4">10</th><th scope="col" colspan="4">11</th>
+                <th scope="col" colspan="4">12</th>
+            </tr>
+
+            <tr>
+                <th scope="row" rowspan="2">Tue</th>
+                <td class="1"></td><td class="2"></td><td class="3"></td><td class="4"></td><td class="5"></td><td class="6"></td><td class="7"></td><td class="8"></td><td class="9"></td><td class="10"></td><td class="11"></td><td class="12"></td>
+                <td class="13"></td><td class="14"></td><td class="15"></td><td class="16"></td><td class="17"></td><td class="18"></td><td class="19"></td><td class="20"></td><td class="21"></td><td class="22"></td><td class="23"></td><td class="24"></td>
+                <td class="25"></td><td class="26"></td><td class="27"></td><td class="28"></td><td class="29"></td><td class="30"></td><td class="31"></td><td class="32"></td><td class="33"></td><td class="34"></td><td class="35"></td><td class="36"></td>
+                <td class="37"></td><td class="38"></td><td class="39"></td><td class="40"></td><td class="41"></td><td class="42"></td><td class="43"></td><td class="44"></td><td class="45"></td><td class="46"></td><td class="47"></td><td class="48"></td>
+            </tr>
+
+            <tr>
+                <td class="49"></td><td class="50"></td><td class="51"></td><td class="52"></td><td class="53"></td><td class="54"></td><td class="55"></td><td class="56"></td><td class="57"></td><td class="58"></td><td class="59"></td><td class="60"></td>
+                <td class="61"></td><td class="62"></td><td class="63"></td><td class="64"></td><td class="65"></td><td class="66"></td><td class="67"></td><td class="68"></td><td class="69"></td><td class="70"></td><td class="71"></td><td class="72"></td>
+                <td class="73"></td><td class="74"></td><td class="75"></td><td class="76"></td><td class="77"></td><td class="78"></td><td class="79"></td><td class="80"></td><td class="81"></td><td class="82"></td><td class="83"></td><td class="84"></td>
+                <td class="85"></td><td class="86"></td><td class="87"></td><td class="88"></td><td class="89"></td><td class="90"></td><td class="91"></td><td class="92"></td><td class="93"></td><td class="94"></td><td class="95"></td><td class="96"></td>
+            </tr>
+            <tr class="hour-col">
+                <th scope="col">12</th><th scope="col" colspan="4">13</th><th scope="col" colspan="4">14</th><th scope="col" colspan="4">15</th>
+                <th scope="col" colspan="4">16</th><th scope="col" colspan="4">17</th><th scope="col" colspan="4">18</th><th scope="col" colspan="4">19</th>
+                <th scope="col" colspan="4">20</th><th scope="col" colspan="4">21</th><th scope="col" colspan="4">22</th><th scope="col" colspan="4">23</th>
+                <th scope="col" colspan="4">0</th>
+            </tr>
+        </table>
+
+        <table id="Wed2" class="timetable">
+            <tr class="hour-col">
+                <th scope="col">0</th><th scope="col" colspan="4">1</th><th scope="col" colspan="4">2</th><th scope="col" colspan="4">3</th>
+                <th scope="col" colspan="4">4</th><th scope="col" colspan="4">5</th><th scope="col" colspan="4">6</th><th scope="col" colspan="4">7</th>
+                <th scope="col" colspan="4">8</th><th scope="col" colspan="4">9</th><th scope="col" colspan="4">10</th><th scope="col" colspan="4">11</th>
+                <th scope="col" colspan="4">12</th>
+            </tr>
+
+            <tr>
+                <th scope="row" rowspan="2">Wed</th>
+                <td class="1"></td><td class="2"></td><td class="3"></td><td class="4"></td><td class="5"></td><td class="6"></td><td class="7"></td><td class="8"></td><td class="9"></td><td class="10"></td><td class="11"></td><td class="12"></td>
+                <td class="13"></td><td class="14"></td><td class="15"></td><td class="16"></td><td class="17"></td><td class="18"></td><td class="19"></td><td class="20"></td><td class="21"></td><td class="22"></td><td class="23"></td><td class="24"></td>
+                <td class="25"></td><td class="26"></td><td class="27"></td><td class="28"></td><td class="29"></td><td class="30"></td><td class="31"></td><td class="32"></td><td class="33"></td><td class="34"></td><td class="35"></td><td class="36"></td>
+                <td class="37"></td><td class="38"></td><td class="39"></td><td class="40"></td><td class="41"></td><td class="42"></td><td class="43"></td><td class="44"></td><td class="45"></td><td class="46"></td><td class="47"></td><td class="48"></td>
+            </tr>
+
+            <tr>
+                <td class="49"></td><td class="50"></td><td class="51"></td><td class="52"></td><td class="53"></td><td class="54"></td><td class="55"></td><td class="56"></td><td class="57"></td><td class="58"></td><td class="59"></td><td class="60"></td>
+                <td class="61"></td><td class="62"></td><td class="63"></td><td class="64"></td><td class="65"></td><td class="66"></td><td class="67"></td><td class="68"></td><td class="69"></td><td class="70"></td><td class="71"></td><td class="72"></td>
+                <td class="73"></td><td class="74"></td><td class="75"></td><td class="76"></td><td class="77"></td><td class="78"></td><td class="79"></td><td class="80"></td><td class="81"></td><td class="82"></td><td class="83"></td><td class="84"></td>
+                <td class="85"></td><td class="86"></td><td class="87"></td><td class="88"></td><td class="89"></td><td class="90"></td><td class="91"></td><td class="92"></td><td class="93"></td><td class="94"></td><td class="95"></td><td class="96"></td>
+            </tr>
+            <tr class="hour-col">
+                <th scope="col">12</th><th scope="col" colspan="4">13</th><th scope="col" colspan="4">14</th><th scope="col" colspan="4">15</th>
+                <th scope="col" colspan="4">16</th><th scope="col" colspan="4">17</th><th scope="col" colspan="4">18</th><th scope="col" colspan="4">19</th>
+                <th scope="col" colspan="4">20</th><th scope="col" colspan="4">21</th><th scope="col" colspan="4">22</th><th scope="col" colspan="4">23</th>
+                <th scope="col" colspan="4">0</th>
+            </tr>
+        </table>
+
+        <table id="Thu3" class="timetable">
+            <tr class="hour-col">
+                <th scope="col">0</th><th scope="col" colspan="4">1</th><th scope="col" colspan="4">2</th><th scope="col" colspan="4">3</th>
+                <th scope="col" colspan="4">4</th><th scope="col" colspan="4">5</th><th scope="col" colspan="4">6</th><th scope="col" colspan="4">7</th>
+                <th scope="col" colspan="4">8</th><th scope="col" colspan="4">9</th><th scope="col" colspan="4">10</th><th scope="col" colspan="4">11</th>
+                <th scope="col" colspan="4">12</th>
+            </tr>
+
+            <tr>
+                <th scope="row" rowspan="2">Thu</th>
+                <td class="1"></td><td class="2"></td><td class="3"></td><td class="4"></td><td class="5"></td><td class="6"></td><td class="7"></td><td class="8"></td><td class="9"></td><td class="10"></td><td class="11"></td><td class="12"></td>
+                <td class="13"></td><td class="14"></td><td class="15"></td><td class="16"></td><td class="17"></td><td class="18"></td><td class="19"></td><td class="20"></td><td class="21"></td><td class="22"></td><td class="23"></td><td class="24"></td>
+                <td class="25"></td><td class="26"></td><td class="27"></td><td class="28"></td><td class="29"></td><td class="30"></td><td class="31"></td><td class="32"></td><td class="33"></td><td class="34"></td><td class="35"></td><td class="36"></td>
+                <td class="37"></td><td class="38"></td><td class="39"></td><td class="40"></td><td class="41"></td><td class="42"></td><td class="43"></td><td class="44"></td><td class="45"></td><td class="46"></td><td class="47"></td><td class="48"></td>
+            </tr>
+
+            <tr>
+                <td class="49"></td><td class="50"></td><td class="51"></td><td class="52"></td><td class="53"></td><td class="54"></td><td class="55"></td><td class="56"></td><td class="57"></td><td class="58"></td><td class="59"></td><td class="60"></td>
+                <td class="61"></td><td class="62"></td><td class="63"></td><td class="64"></td><td class="65"></td><td class="66"></td><td class="67"></td><td class="68"></td><td class="69"></td><td class="70"></td><td class="71"></td><td class="72"></td>
+                <td class="73"></td><td class="74"></td><td class="75"></td><td class="76"></td><td class="77"></td><td class="78"></td><td class="79"></td><td class="80"></td><td class="81"></td><td class="82"></td><td class="83"></td><td class="84"></td>
+                <td class="85"></td><td class="86"></td><td class="87"></td><td class="88"></td><td class="89"></td><td class="90"></td><td class="91"></td><td class="92"></td><td class="93"></td><td class="94"></td><td class="95"></td><td class="96"></td>
+            </tr>
+            <tr class="hour-col">
+                <th scope="col">12</th><th scope="col" colspan="4">13</th><th scope="col" colspan="4">14</th><th scope="col" colspan="4">15</th>
+                <th scope="col" colspan="4">16</th><th scope="col" colspan="4">17</th><th scope="col" colspan="4">18</th><th scope="col" colspan="4">19</th>
+                <th scope="col" colspan="4">20</th><th scope="col" colspan="4">21</th><th scope="col" colspan="4">22</th><th scope="col" colspan="4">23</th>
+                <th scope="col" colspan="4">0</th>
+            </tr>
+        </table>
+
+        <table id="Fri4" class="timetable">
+            <tr class="hour-col">
+                <th scope="col">0</th><th scope="col" colspan="4">1</th><th scope="col" colspan="4">2</th><th scope="col" colspan="4">3</th>
+                <th scope="col" colspan="4">4</th><th scope="col" colspan="4">5</th><th scope="col" colspan="4">6</th><th scope="col" colspan="4">7</th>
+                <th scope="col" colspan="4">8</th><th scope="col" colspan="4">9</th><th scope="col" colspan="4">10</th><th scope="col" colspan="4">11</th>
+                <th scope="col" colspan="4">12</th>
+            </tr>
+
+            <tr>
+                <th scope="row" rowspan="2">Fri</th>
+                <td class="1"></td><td class="2"></td><td class="3"></td><td class="4"></td><td class="5"></td><td class="6"></td><td class="7"></td><td class="8"></td><td class="9"></td><td class="10"></td><td class="11"></td><td class="12"></td>
+                <td class="13"></td><td class="14"></td><td class="15"></td><td class="16"></td><td class="17"></td><td class="18"></td><td class="19"></td><td class="20"></td><td class="21"></td><td class="22"></td><td class="23"></td><td class="24"></td>
+                <td class="25"></td><td class="26"></td><td class="27"></td><td class="28"></td><td class="29"></td><td class="30"></td><td class="31"></td><td class="32"></td><td class="33"></td><td class="34"></td><td class="35"></td><td class="36"></td>
+                <td class="37"></td><td class="38"></td><td class="39"></td><td class="40"></td><td class="41"></td><td class="42"></td><td class="43"></td><td class="44"></td><td class="45"></td><td class="46"></td><td class="47"></td><td class="48"></td>
+            </tr>
+
+            <tr>
+                <td class="49"></td><td class="50"></td><td class="51"></td><td class="52"></td><td class="53"></td><td class="54"></td><td class="55"></td><td class="56"></td><td class="57"></td><td class="58"></td><td class="59"></td><td class="60"></td>
+                <td class="61"></td><td class="62"></td><td class="63"></td><td class="64"></td><td class="65"></td><td class="66"></td><td class="67"></td><td class="68"></td><td class="69"></td><td class="70"></td><td class="71"></td><td class="72"></td>
+                <td class="73"></td><td class="74"></td><td class="75"></td><td class="76"></td><td class="77"></td><td class="78"></td><td class="79"></td><td class="80"></td><td class="81"></td><td class="82"></td><td class="83"></td><td class="84"></td>
+                <td class="85"></td><td class="86"></td><td class="87"></td><td class="88"></td><td class="89"></td><td class="90"></td><td class="91"></td><td class="92"></td><td class="93"></td><td class="94"></td><td class="95"></td><td class="96"></td>
+            </tr>
+            <tr class="hour-col">
+                <th scope="col">12</th><th scope="col" colspan="4">13</th><th scope="col" colspan="4">14</th><th scope="col" colspan="4">15</th>
+                <th scope="col" colspan="4">16</th><th scope="col" colspan="4">17</th><th scope="col" colspan="4">18</th><th scope="col" colspan="4">19</th>
+                <th scope="col" colspan="4">20</th><th scope="col" colspan="4">21</th><th scope="col" colspan="4">22</th><th scope="col" colspan="4">23</th>
+                <th scope="col" colspan="4">0</th>
+            </tr>
+        </table>
+
+        <table id="Sat5" class="timetable">
+            <tr class="hour-col">
+                <th scope="col">0</th><th scope="col" colspan="4">1</th><th scope="col" colspan="4">2</th><th scope="col" colspan="4">3</th>
+                <th scope="col" colspan="4">4</th><th scope="col" colspan="4">5</th><th scope="col" colspan="4">6</th><th scope="col" colspan="4">7</th>
+                <th scope="col" colspan="4">8</th><th scope="col" colspan="4">9</th><th scope="col" colspan="4">10</th><th scope="col" colspan="4">11</th>
+                <th scope="col" colspan="4">12</th>
+            </tr>
+
+            <tr>
+                <th scope="row" rowspan="2">Sat</th>
+                <td class="1"></td><td class="2"></td><td class="3"></td><td class="4"></td><td class="5"></td><td class="6"></td><td class="7"></td><td class="8"></td><td class="9"></td><td class="10"></td><td class="11"></td><td class="12"></td>
+                <td class="13"></td><td class="14"></td><td class="15"></td><td class="16"></td><td class="17"></td><td class="18"></td><td class="19"></td><td class="20"></td><td class="21"></td><td class="22"></td><td class="23"></td><td class="24"></td>
+                <td class="25"></td><td class="26"></td><td class="27"></td><td class="28"></td><td class="29"></td><td class="30"></td><td class="31"></td><td class="32"></td><td class="33"></td><td class="34"></td><td class="35"></td><td class="36"></td>
+                <td class="37"></td><td class="38"></td><td class="39"></td><td class="40"></td><td class="41"></td><td class="42"></td><td class="43"></td><td class="44"></td><td class="45"></td><td class="46"></td><td class="47"></td><td class="48"></td>
+            </tr>
+
+            <tr>
+                <td class="49"></td><td class="50"></td><td class="51"></td><td class="52"></td><td class="53"></td><td class="54"></td><td class="55"></td><td class="56"></td><td class="57"></td><td class="58"></td><td class="59"></td><td class="60"></td>
+                <td class="61"></td><td class="62"></td><td class="63"></td><td class="64"></td><td class="65"></td><td class="66"></td><td class="67"></td><td class="68"></td><td class="69"></td><td class="70"></td><td class="71"></td><td class="72"></td>
+                <td class="73"></td><td class="74"></td><td class="75"></td><td class="76"></td><td class="77"></td><td class="78"></td><td class="79"></td><td class="80"></td><td class="81"></td><td class="82"></td><td class="83"></td><td class="84"></td>
+                <td class="85"></td><td class="86"></td><td class="87"></td><td class="88"></td><td class="89"></td><td class="90"></td><td class="91"></td><td class="92"></td><td class="93"></td><td class="94"></td><td class="95"></td><td class="96"></td>
+            </tr>
+            <tr class="hour-col">
+                <th scope="col">12</th><th scope="col" colspan="4">13</th><th scope="col" colspan="4">14</th><th scope="col" colspan="4">15</th>
+                <th scope="col" colspan="4">16</th><th scope="col" colspan="4">17</th><th scope="col" colspan="4">18</th><th scope="col" colspan="4">19</th>
+                <th scope="col" colspan="4">20</th><th scope="col" colspan="4">21</th><th scope="col" colspan="4">22</th><th scope="col" colspan="4">23</th>
+                <th scope="col" colspan="4">0</th>
+            </tr>
+        </table>
+
+        <table id="Sun6" class="timetable">
+            <tr class="hour-col">
+                <th scope="col">0</th><th scope="col" colspan="4">1</th><th scope="col" colspan="4">2</th><th scope="col" colspan="4">3</th>
+                <th scope="col" colspan="4">4</th><th scope="col" colspan="4">5</th><th scope="col" colspan="4">6</th><th scope="col" colspan="4">7</th>
+                <th scope="col" colspan="4">8</th><th scope="col" colspan="4">9</th><th scope="col" colspan="4">10</th><th scope="col" colspan="4">11</th>
+                <th scope="col" colspan="4">12</th>
+            </tr>
+
+            <tr>
+                <th scope="row" rowspan="2">Sun</th>
+                <td class="1"></td><td class="2"></td><td class="3"></td><td class="4"></td><td class="5"></td><td class="6"></td><td class="7"></td><td class="8"></td><td class="9"></td><td class="10"></td><td class="11"></td><td class="12"></td>
+                <td class="13"></td><td class="14"></td><td class="15"></td><td class="16"></td><td class="17"></td><td class="18"></td><td class="19"></td><td class="20"></td><td class="21"></td><td class="22"></td><td class="23"></td><td class="24"></td>
+                <td class="25"></td><td class="26"></td><td class="27"></td><td class="28"></td><td class="29"></td><td class="30"></td><td class="31"></td><td class="32"></td><td class="33"></td><td class="34"></td><td class="35"></td><td class="36"></td>
+                <td class="37"></td><td class="38"></td><td class="39"></td><td class="40"></td><td class="41"></td><td class="42"></td><td class="43"></td><td class="44"></td><td class="45"></td><td class="46"></td><td class="47"></td><td class="48"></td>
+            </tr>
+
+            <tr>
+                <td class="49"></td><td class="50"></td><td class="51"></td><td class="52"></td><td class="53"></td><td class="54"></td><td class="55"></td><td class="56"></td><td class="57"></td><td class="58"></td><td class="59"></td><td class="60"></td>
+                <td class="61"></td><td class="62"></td><td class="63"></td><td class="64"></td><td class="65"></td><td class="66"></td><td class="67"></td><td class="68"></td><td class="69"></td><td class="70"></td><td class="71"></td><td class="72"></td>
+                <td class="73"></td><td class="74"></td><td class="75"></td><td class="76"></td><td class="77"></td><td class="78"></td><td class="79"></td><td class="80"></td><td class="81"></td><td class="82"></td><td class="83"></td><td class="84"></td>
+                <td class="85"></td><td class="86"></td><td class="87"></td><td class="88"></td><td class="89"></td><td class="90"></td><td class="91"></td><td class="92"></td><td class="93"></td><td class="94"></td><td class="95"></td><td class="96"></td>
+            </tr>
+            <tr class="hour-col">
+                <th scope="col">12</th><th scope="col" colspan="4">13</th><th scope="col" colspan="4">14</th><th scope="col" colspan="4">15</th>
+                <th scope="col" colspan="4">16</th><th scope="col" colspan="4">17</th><th scope="col" colspan="4">18</th><th scope="col" colspan="4">19</th>
+                <th scope="col" colspan="4">20</th><th scope="col" colspan="4">21</th><th scope="col" colspan="4">22</th><th scope="col" colspan="4">23</th>
+                <th scope="col" colspan="4">0</th>
+            </tr>
+        </table>
+        <button id="button-done">Done</button>
+    </div>
+    <!-- <script src="config.js"></script> -->
+    <script src="{{url_for('static', filename='config.js')}}"></script>
+</body>
+</html>
